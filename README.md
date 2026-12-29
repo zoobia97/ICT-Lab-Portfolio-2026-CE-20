@@ -6,7 +6,7 @@ About Me
 
 My name is Zobia Batool. I am a Computer Engineering student at UET Lahore.
 
-About This Portfolio
+Information of Portfolio
 
 This repository contains my Applications of ICT lab tasks and practical work completed during the semester.
 
@@ -21,7 +21,7 @@ MS Excel
 * Lab Task 2(i)
 * Lab Task 2(ii)
 
-Snap Programming
+Snap Programminggggggggg
 
 * Lab Task 3
 * Lab Task 4(i)
