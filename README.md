@@ -38,10 +38,10 @@ Skills
 
 Goal
 
-To improve my technical skills and build a strong foundation in Information and Communication Technology.
+To improve my technical skills, good improvement and build a strong foundation in Information and Communication Technology.
 
 Course: Applications of ICT Lab
 
 University: University of Engineering and Technology, Lahore
 
-Department: Computer Engineering
+Department: Computer Engineering 
